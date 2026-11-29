@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -18,6 +19,8 @@
             transition: 0.3s;
         }
 
+        /* Menu */
+
         .menu {
             width: 100%;
             padding: 20px;
@@ -26,6 +29,7 @@
             text-align: center;
             transition: 0.3s;
         }
+
         .menu h1 {
             margin: 0 0 8px;
             color: #222;
@@ -68,6 +72,8 @@
             color: #ffffff;
         }
 
+        /* Botões */
+
         .botao-tema {
             position: fixed;
             top: 15px;
@@ -103,6 +109,100 @@
         .botao-idioma:hover {
             opacity: 0.85;
         }
+
+        /* Conteúdo principal */
+
+        .conteudo {
+            width: 90%;
+            max-width: 1400px;
+            margin: 40px auto;
+        }
+
+        .titulo-conteudo {
+            width: 300px;
+            padding: 20px;
+            margin-bottom: 35px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .titulo-conteudo h1 {
+            margin: 0;
+            color: #24436b;
+            font-size: 28px;
+        }
+
+        .secao {
+            width: 100%;
+            padding: 35px;
+            margin-bottom: 25px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .secao h2 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #24436b;
+            font-size: 24px;
+        }
+
+        .secao p {
+            font-size: 17px;
+            line-height: 1.8;
+            text-align: justify;
+            color: #444;
+        }
+
+        /* Dados científicos */
+
+        .dados-cientificos {
+            margin-top: 30px;
+            padding: 25px;
+            background: #e9eef7;
+            border-left: 5px solid #24436b;
+            border-radius: 8px;
+        }
+
+        .dados-cientificos h3 {
+            margin-top: 0;
+            color: #24436b;
+            font-size: 21px;
+        }
+
+        .dados-cientificos ul {
+            padding-left: 22px;
+        }
+
+        .dados-cientificos li {
+            margin-bottom: 12px;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .fonte {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #c5cede;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .fonte a {
+            color: #24436b;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .fonte a:hover {
+            text-decoration: underline;
+        }
+
+        /* Modo noturno */
 
         body.modo-noturno {
             background: #121212;
@@ -140,6 +240,36 @@
             color: #222222;
         }
 
+        body.modo-noturno .titulo-conteudo,
+        body.modo-noturno .secao {
+            background: #1e1e1e;
+        }
+
+        body.modo-noturno .titulo-conteudo h1,
+        body.modo-noturno .secao h2 {
+            color: #8bb8f0;
+        }
+
+        body.modo-noturno .secao p {
+            color: #dddddd;
+        }
+
+        body.modo-noturno .dados-cientificos {
+            background: #292f3a;
+            border-left-color: #8bb8f0;
+        }
+
+        body.modo-noturno .dados-cientificos h3,
+        body.modo-noturno .fonte a {
+            color: #8bb8f0;
+        }
+
+        body.modo-noturno .fonte {
+            border-top-color: #555;
+        }
+
+        /* Responsividade */
+
         @media (max-width: 520px) {
             .menu {
                 padding-top: 65px;
@@ -156,11 +286,33 @@
             .botao-idioma {
                 right: 145px;
             }
+
+            .conteudo {
+                width: 94%;
+            }
+
+            .titulo-conteudo {
+                width: 100%;
+            }
+
+            .secao {
+                padding: 22px;
+            }
+
+            .secao p {
+                font-size: 15px;
+            }
+
+            .dados-cientificos {
+                padding: 18px;
+            }
         }
     </style>
 </head>
 
 <body>
+
+    <!-- Botões de tema e idioma -->
 
     <button class="botao-tema" id="botaoTema"
             onclick="alternarTema()" aria-pressed="false">
@@ -172,7 +324,10 @@
         🇺🇸 English
     </button>
 
+    <!-- Menu -->
+
     <nav class="menu">
+
         <h1 id="titulo">Menu</h1>
         <h2 id="projeto">Projeto Integrador</h2>
         <h3 id="sobre">Sobre nós</h3>
@@ -180,50 +335,390 @@
         <div class="links">
             <a href="gabb.html">Gabriel Senger Piana</a>
             <a href="#pedro-geraldi">Pedro Geraldi</a>
-            <a rel="stylesheet" href="lucas.html">Lucas Gowert</a>
+            <a href="lucas.html">Lucas Gowert</a>
         </div>
+
     </nav>
 
+    <!-- Conteúdo principal -->
+
+    <main class="conteudo">
+
+        <!-- Título -->
+
+        <div class="titulo-conteudo">
+            <h1 id="tituloTCT">TCT</h1>
+        </div>
+
+        <!-- Primeira seção -->
+
+        <section class="secao">
+
+            <h2 id="tituloQueimadas">
+                Queimadas na Amazônia
+            </h2>
+
+            <p id="textoQueimadas">
+                A Amazônia é a maior floresta tropical do mundo e possui
+                uma enorme importância para o equilíbrio ambiental do
+                planeta. Entretanto, as queimadas representam uma das
+                principais ameaças a esse bioma. Grande parte desses
+                incêndios está relacionada às atividades humanas, como
+                o desmatamento, a expansão agropecuária e a limpeza de
+                terrenos para utilização do solo.
+
+                <br><br>
+
+                Durante os períodos de seca, a vegetação fica mais
+                vulnerável à propagação do fogo, fazendo com que os
+                incêndios possam atingir grandes áreas da floresta.
+                Além disso, as queimadas liberam grandes quantidades
+                de gases e partículas na atmosfera, contribuindo para
+                a poluição do ar e para o agravamento das mudanças
+                climáticas.
+            </p>
+
+        </section>
+
+        <!-- Segunda seção -->
+
+        <section class="secao">
+
+            <h2 id="tituloConsequencias">
+                Consequências das queimadas
+            </h2>
+
+            <p id="textoConsequencias">
+                As queimadas na Amazônia provocam diversos impactos
+                ambientais e sociais. Entre as principais consequências
+                está a destruição de habitats naturais, que ameaça a
+                sobrevivência de inúmeras espécies de animais e plantas.
+                A perda da vegetação também prejudica a biodiversidade
+                e compromete o equilíbrio dos ecossistemas.
+
+                <br><br>
+
+                Outro impacto importante é a emissão de gases de efeito
+                estufa, que contribui para o aquecimento global.
+                A fumaça produzida pelos incêndios também prejudica a
+                qualidade do ar e pode causar problemas respiratórios
+                na população, principalmente em regiões próximas aos
+                focos de incêndio.
+
+                <br><br>
+
+                Além dos danos ambientais, as queimadas afetam
+                comunidades indígenas, populações tradicionais e
+                trabalhadores rurais, que dependem diretamente dos
+                recursos naturais da floresta. Por isso, combater as
+                queimadas e incentivar a preservação da Amazônia são
+                medidas fundamentais para proteger o meio ambiente
+                e garantir a qualidade de vida das futuras gerações.
+            </p>
+
+            <!-- Dados científicos -->
+
+            <div class="dados-cientificos">
+
+                <h3 id="tituloDados">Dados científicos</h3>
+
+                <ul id="listaDados">
+
+                    <li>
+                        Entre 2010 e 2024, as queimadas emitiram,
+                        em média, aproximadamente 1,47 bilhão de
+                        toneladas de CO₂ por ano na Amazônia.
+                    </li>
+
+                    <li>
+                        O balanço médio de carbono da Amazônia
+                        foi de aproximadamente 1,17 bilhão de
+                        toneladas de CO₂ por ano.
+                    </li>
+
+                    <li>
+                        A pesquisa identificou que a absorção
+                        de carbono pela floresta não foi suficiente
+                        para compensar as emissões registradas,
+                        resultando em um saldo de aproximadamente
+                        300 milhões de toneladas de CO₂ por ano.
+                    </li>
+
+                </ul>
+
+                <!-- Fontes científicas -->
+
+                <div class="fonte">
+
+                    <strong id="textoFonte">Fontes:</strong>
+
+                    <br>
+
+                    GATTI, Luciana V. et al. (2026).
+                    <em>
+                        Amazon carbon emissions driven by human
+                        actions amplified by droughts.
+                    </em>
+                    Nature, v. 658, p. 1188-1193, 2026.
+
+                    <br>
+
+                    <a
+                        href="https://www.nature.com/articles/s41586-026-11168-1"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="linkFonte">
+                        Acessar artigo científico - Nature
+                    </a>
+
+                    <br><br>
+
+                    <a
+                        href="https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/estudo-do-inpe-publicado-na-nature-aponta-atividades-humanas-como-principal-fator-das-emissoes-de-carbono-na-amazonia"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="linkINPE">
+                        Consultar publicação do INPE
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+
     <script>
+
         let idiomaIngles = false;
 
+        /* Alternar tema */
+
         function alternarTema() {
+
             const corpo = document.body;
             const botao = document.getElementById("botaoTema");
 
             corpo.classList.toggle("modo-noturno");
 
             if (corpo.classList.contains("modo-noturno")) {
-                botao.innerHTML = idiomaIngles ? "☀️ Light mode" : "☀️ Modo claro";
+
+                botao.innerHTML = idiomaIngles
+                    ? "☀️ Light mode"
+                    : "☀️ Modo claro";
+
                 botao.setAttribute("aria-pressed", "true");
+
             } else {
-                botao.innerHTML = idiomaIngles ? "🌙 Dark mode" : "🌙 Modo noturno";
+
+                botao.innerHTML = idiomaIngles
+                    ? "🌙 Dark mode"
+                    : "🌙 Modo noturno";
+
                 botao.setAttribute("aria-pressed", "false");
+
             }
+
         }
 
+        /* Alternar idioma */
+
         function alternarIdioma() {
+
             idiomaIngles = !idiomaIngles;
 
-            document.documentElement.lang = idiomaIngles ? "en" : "pt-BR";
+            document.documentElement.lang =
+                idiomaIngles ? "en" : "pt-BR";
 
             document.getElementById("titulo").textContent =
                 "Menu";
 
             document.getElementById("projeto").textContent =
-                idiomaIngles ? "Integration Project" : "Projeto Integrador";
+                idiomaIngles
+                ? "Integration Project"
+                : "Projeto Integrador";
 
             document.getElementById("sobre").textContent =
-                idiomaIngles ? "About us" : "Sobre nós";
+                idiomaIngles
+                ? "About us"
+                : "Sobre nós";
 
             document.getElementById("botaoIdioma").textContent =
-                idiomaIngles ? "🇧🇷 Português" : "🇺🇸 English";
+                idiomaIngles
+                ? "🇧🇷 Português"
+                : "🇺🇸 English";
+
+            document.getElementById("tituloTCT").textContent =
+                "TCT";
+
+            /* Primeira seção */
+
+            document.getElementById("tituloQueimadas").textContent =
+                idiomaIngles
+                ? "Fires in the Amazon"
+                : "Queimadas na Amazônia";
+
+            document.getElementById("textoQueimadas").innerHTML =
+                idiomaIngles
+                ? `The Amazon is the largest tropical rainforest in the
+                   world and plays an enormous role in maintaining the
+                   planet's environmental balance. However, fires are
+                   one of the main threats to this biome. Many of these
+                   fires are related to human activities, such as
+                   deforestation, agricultural expansion and land
+                   clearing.<br><br>
+                   During dry periods, vegetation becomes more
+                   vulnerable to the spread of fire, allowing fires
+                   to affect large areas of the forest. In addition,
+                   fires release large amounts of gases and particles
+                   into the atmosphere, contributing to air pollution
+                   and worsening climate change.`
+                : `A Amazônia é a maior floresta tropical do mundo e possui
+                   uma enorme importância para o equilíbrio ambiental do
+                   planeta. Entretanto, as queimadas representam uma das
+                   principais ameaças a esse bioma. Grande parte desses
+                   incêndios está relacionada às atividades humanas, como
+                   o desmatamento, a expansão agropecuária e a limpeza de
+                   terrenos para utilização do solo.<br><br>
+                   Durante os períodos de seca, a vegetação fica mais
+                   vulnerável à propagação do fogo, fazendo com que os
+                   incêndios possam atingir grandes áreas da floresta.
+                   Além disso, as queimadas liberam grandes quantidades
+                   de gases e partículas na atmosfera, contribuindo para
+                   a poluição do ar e para o agravamento das mudanças
+                   climáticas.`;
+
+            /* Segunda seção */
+
+            document.getElementById("tituloConsequencias").textContent =
+                idiomaIngles
+                ? "Consequences of fires"
+                : "Consequências das queimadas";
+
+            document.getElementById("textoConsequencias").innerHTML =
+                idiomaIngles
+                ? `Fires in the Amazon cause several environmental and
+                   social impacts. One of the main consequences is the
+                   destruction of natural habitats, threatening the
+                   survival of numerous animal and plant species.
+                   The loss of vegetation also harms biodiversity and
+                   compromises the balance of ecosystems.<br><br>
+                   Another important impact is the emission of
+                   greenhouse gases, which contributes to global
+                   warming. Smoke from fires also harms air quality
+                   and can cause respiratory problems, especially
+                   among people living near fire locations.<br><br>
+                   In addition to environmental damage, fires affect
+                   indigenous communities, traditional populations
+                   and rural workers who depend directly on the
+                   forest's natural resources. Therefore, fighting
+                   fires and encouraging the preservation of the
+                   Amazon are essential measures to protect the
+                   environment and ensure quality of life for
+                   future generations.`
+                : `As queimadas na Amazônia provocam diversos impactos
+                   ambientais e sociais. Entre as principais consequências
+                   está a destruição de habitats naturais, que ameaça a
+                   sobrevivência de inúmeras espécies de animais e plantas.
+                   A perda da vegetação também prejudica a biodiversidade
+                   e compromete o equilíbrio dos ecossistemas.<br><br>
+                   Outro impacto importante é a emissão de gases de efeito
+                   estufa, que contribui para o aquecimento global.
+                   A fumaça produzida pelos incêndios também prejudica a
+                   qualidade do ar e pode causar problemas respiratórios
+                   na população, principalmente em regiões próximas aos
+                   focos de incêndio.<br><br>
+                   Além dos danos ambientais, as queimadas afetam
+                   comunidades indígenas, populações tradicionais e
+                   trabalhadores rurais, que dependem diretamente dos
+                   recursos naturais da floresta. Por isso, combater as
+                   queimadas e incentivar a preservação da Amazônia são
+                   medidas fundamentais para proteger o meio ambiente
+                   e garantir a qualidade de vida das futuras gerações.`;
+
+            /* Dados científicos */
+
+            document.getElementById("tituloDados").textContent =
+                idiomaIngles
+                ? "Scientific data"
+                : "Dados científicos";
+
+            document.getElementById("listaDados").innerHTML =
+                idiomaIngles
+                ? `
+                    <li>
+                        Between 2010 and 2024, fires emitted an
+                        average of approximately 1.47 billion
+                        tonnes of CO₂ per year in the Amazon.
+                    </li>
+
+                    <li>
+                        The Amazon's average carbon balance was
+                        approximately 1.17 billion tonnes of
+                        CO₂ per year.
+                    </li>
+
+                    <li>
+                        The research found that carbon absorption
+                        by the forest was insufficient to offset
+                        the emissions, resulting in a net balance
+                        of approximately 300 million tonnes of
+                        CO₂ per year.
+                    </li>
+                `
+                : `
+                    <li>
+                        Entre 2010 e 2024, as queimadas emitiram,
+                        em média, aproximadamente 1,47 bilhão de
+                        toneladas de CO₂ por ano na Amazônia.
+                    </li>
+
+                    <li>
+                        O balanço médio de carbono da Amazônia
+                        foi de aproximadamente 1,17 bilhão de
+                        toneladas de CO₂ por ano.
+                    </li>
+
+                    <li>
+                        A pesquisa identificou que a absorção
+                        de carbono pela floresta não foi suficiente
+                        para compensar as emissões registradas,
+                        resultando em um saldo de aproximadamente
+                        300 milhões de toneladas de CO₂ por ano.
+                    </li>
+                `;
+
+            /* Tradução das fontes */
+
+            document.getElementById("textoFonte").textContent =
+                idiomaIngles ? "Sources:" : "Fontes:";
+
+            document.getElementById("linkFonte").textContent =
+                idiomaIngles
+                ? "Read scientific article - Nature"
+                : "Acessar artigo científico - Nature";
+
+            document.getElementById("linkINPE").textContent =
+                idiomaIngles
+                ? "Read INPE publication"
+                : "Consultar publicação do INPE";
+
+            /* Botão de tema */
 
             document.getElementById("botaoTema").textContent =
                 document.body.classList.contains("modo-noturno")
-                ? (idiomaIngles ? "☀️ Light mode" : "☀️ Modo claro")
-                : (idiomaIngles ? "🌙 Dark mode" : "🌙 Modo noturno");
+                ? (idiomaIngles
+                    ? "☀️ Light mode"
+                    : "☀️ Modo claro")
+                : (idiomaIngles
+                    ? "🌙 Dark mode"
+                    : "🌙 Modo noturno");
+
         }
+
     </script>
 
 </body>
