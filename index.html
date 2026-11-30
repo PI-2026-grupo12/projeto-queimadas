@@ -214,6 +214,18 @@
             margin-bottom: 18px;
         }
 
+        /* Crônica */
+
+        .cronica-container {
+            margin-top: 30px;
+        }
+
+        .cronica-container h3 {
+            color: #24436b;
+            font-size: 21px;
+            margin-bottom: 18px;
+        }
+
         .video-wrapper {
             position: relative;
             width: 100%;
@@ -292,7 +304,8 @@
 
         body.modo-noturno .dados-cientificos h3,
         body.modo-noturno .fonte a,
-        body.modo-noturno .video-container h3 {
+        body.modo-noturno .video-container h3,
+        body.modo-noturno .cronica-container h3 {
             color: #8bb8f0;
         }
 
@@ -538,6 +551,34 @@
 
             </div>
 
+            <!-- Crônica -->
+
+            <div class="cronica-container">
+
+                <h3 id="tituloCronica">Cinzas que não viram flor</h3>
+
+                <div id="textoCronica">
+
+                    <p>
+                        <strong>A fumaça chega antes mesmo de vermos o fogo. Primeiro é o cheiro acre que invade as frestas da janela, pesa no peito e faz os olhos arderem sem aviso. Depois vem o céu esbranquiçado, tirando do sol a força de esquentar e deixando apenas um clarão pálido sobre a rua.</strong>
+                    </p>
+
+                    <p>
+                        Há quem tente romantizar a paisagem, falando da força da natureza que brota depois da tragédia. Mas a queimada não é um ciclo poético quando nasce do descaso ou do crime. Ela não pede licença: devora cercas, cala passarinhos, engole o que levou décadas para crescer e deixa para trás um chão preto, seco e silencioso.
+                    </p>
+
+                    <p>
+                        Quem paga a conta mais rápida nem sempre aparece nos mapas de satélite. Está na criança que acorda tossindo no meio da madrugada, no idoso que sente o ar faltar, no trabalhador que vê a lavoura ou o quintal virar carvão. A fumaça entra em casa sem ser convidada e cobra seu preço em consultas, remédios e noites mal dormidas.
+                    </p>
+
+                    <p>
+                        Talvez o verdadeiro escândalo das queimadas não seja apenas o calor das chamas, mas o hábito de olhar para o horizonte cinza e achar que é só "mais uma época seca". Enquanto o fogo avançar sobre a mata e a impunidade avançar sobre a lei, o que sobra no ar não é promessa de recomeço — é apenas o aviso de que estamos queimando o nosso próprio fôlego.
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>
@@ -765,6 +806,40 @@
                 idiomaIngles
                 ? "Explanatory video"
                 : "Vídeo explicativo";
+
+            /* Crônica */
+
+            document.getElementById("tituloCronica").textContent =
+                idiomaIngles
+                ? "Ashes That Never Turn into Flowers"
+                : "Cinzas que não viram flor";
+
+            document.getElementById("textoCronica").innerHTML =
+                idiomaIngles
+                ? `<p>
+                    <strong>Smoke arrives before we even see the fire. First comes the acrid smell, slipping through the cracks of the window, weighing on the chest and making the eyes sting without warning. Then the sky turns whitish, taking the sun's warmth away and leaving only a pale glow over the street.</strong>
+                   </p>
+                   <p>
+                    Some try to romanticize the landscape, speaking of nature's strength as it grows back after tragedy. But a wildfire is not a poetic cycle when it is caused by neglect or crime. It asks for no permission: it devours fences, silences birds, swallows what took decades to grow and leaves behind black, dry and silent ground.
+                   </p>
+                   <p>
+                    Those who pay the quickest price do not always appear on satellite maps. They are the child who wakes up coughing in the middle of the night, the elderly person who struggles to breathe, the worker who sees a crop field or backyard turned to charcoal. Smoke enters homes uninvited and demands its price in medical appointments, medicine and sleepless nights.
+                   </p>
+                   <p>
+                    Perhaps the true scandal of wildfires is not only the heat of the flames, but the habit of looking at the gray horizon and thinking it is just "another dry season". As long as fire advances over the forest and impunity advances over the law, what remains in the air is not a promise of renewal — it is a warning that we are burning our own breath.
+                   </p>`
+                : `<p>
+                    <strong>A fumaça chega antes mesmo de vermos o fogo. Primeiro é o cheiro acre que invade as frestas da janela, pesa no peito e faz os olhos arderem sem aviso. Depois vem o céu esbranquiçado, tirando do sol a força de esquentar e deixando apenas um clarão pálido sobre a rua.</strong>
+                   </p>
+                   <p>
+                    Há quem tente romantizar a paisagem, falando da força da natureza que brota depois da tragédia. Mas a queimada não é um ciclo poético quando nasce do descaso ou do crime. Ela não pede licença: devora cercas, cala passarinhos, engole o que levou décadas para crescer e deixa para trás um chão preto, seco e silencioso.
+                   </p>
+                   <p>
+                    Quem paga a conta mais rápida nem sempre aparece nos mapas de satélite. Está na criança que acorda tossindo no meio da madrugada, no idoso que sente o ar faltar, no trabalhador que vê a lavoura ou o quintal virar carvão. A fumaça entra em casa sem ser convidada e cobra seu preço em consultas, remédios e noites mal dormidas.
+                   </p>
+                   <p>
+                    Talvez o verdadeiro escândalo das queimadas não seja apenas o calor das chamas, mas o hábito de olhar para o horizonte cinza e achar que é só "mais uma época seca". Enquanto o fogo avançar sobre a mata e a impunidade avançar sobre a lei, o que sobra no ar não é promessa de recomeço — é apenas o aviso de que estamos queimando o nosso próprio fôlego.
+                   </p>`;
 
             /* Botão de tema */
 
